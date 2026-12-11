@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #202936;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+}
+
+.logo {
+    width: 100px;
+}
+
+.header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.header div a {
+    text-decoration: none;
+    color: #159bd0;
+    margin-left: 15px;
+}
+
+.solucioERP {
+    height: 430px;
+    background-image: url("./../img/fondoSAP.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    color: white;
+}
+
+.solucioERP h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.solucioERP p {
+    font-size: 18px;
+}
+
+
+.contenedores {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 20px 30px 60px;
+}
+
+.caracteristicas h2{
+    text-align: center;
+}
+.GestionFinanciera {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.GestionFinanciera h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.GestionFinanciera p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+.GestionGastos {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.GestionGastos h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.GestionGastos p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+.ExperienciaCliente {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.ExperienciaCliente h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.ExperienciaCliente p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 30px;
+    background-color: white;
+    border-top: 1px solid #e5e5e5;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #777;
+    font-size: 13px;
+}
+
